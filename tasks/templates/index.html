@@ -1,33 +1,44 @@
 <!DOCTYPE html>
-<html>
+<html>   <!-- комментарий -->
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8"> <!--этот тег указывает браузеру, как именно интерпретировать текст -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- это тег для адаптивности сайта -->
     <title>Task Tracker</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> <!-- подключение библиотеки bootstrap, чтобы импортировать стиль css. здесь в параметре integrity указывается контрольная сумма файла, чтобы убедиться, что файл не был изменен. crossorigin="anonymous" указывает браузеру, что файл можно загружать с любого домена. -->
 
   </head>
   <body>
-    {% csrf_token %}
+    {% csrf_token %} <!-- это тег для защиты от csrf атак. он генерирует токен, который нужно передавать в форме. -->
       <div class="container">
         <br>
-        <h2><strong>Task Tracker Корнеев Н.В. 📝</strong></h2>
+        <h2><strong>Task Tracker Маркин Т.В. 📝</strong></h2>
 
         <br>
 
-         <ul class="list-group">
+         <ul class="list-group"> <!--- это тег для создания списка --->
 
             <li class="list-group-item mb-2">
-              1. Прочитать лекцию по Django.
+              1. Проснуться.
             </li> 
             <li class="list-group-item mb-2">
-              2. Рассмотреть пример шаблона по Django.
+              2. Приехать в университет.
             </li> 
             <li class="list-group-item mb-2">
-              3. Создать bash скрипт для развертывания шаблона приложения.
+              3. Поработать пару часов.
             </li> 
-
+            <li class="list-group-item mb-2">
+              4. Сходить на все пары.
+            </li> 
+            <li class="list-group-item mb-2">
+              5. Продолжить работать.
+            </li> 
+            <li class="list-group-item mb-2">
+              6. Поменять компьютерные мыши в нескольких аудиториях.
+            </li> 
+            <li class="list-group-item mb-2">
+              7. Сделать вечерний обход и пойти домой.
+            </li>
         </ul>
 
 
@@ -35,8 +46,8 @@
       </div>
 
 
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script> <!-- подключение библиотеки bootstrap, чтобы импортировать стиль js. здесь в параметре integrity указывается контрольная сумма файла, чтобы убедиться, что файл не был изменен. -->
+  
 
 
   </body>
